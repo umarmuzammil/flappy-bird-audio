@@ -1,7 +1,3 @@
-# FlappyBird AudioBased
+# flappy-bird-audio
 
-
-
-This is a very simple implementation of flappybird to work with voice loudness in Unity for self learning purposes. 
-
-The base game used for audio implementation is provided by Unity Technologies. 
+A very simple implementation of flappy bird to work with voice loudness in Unity, for self learning. The base game used for the audio part is provided by Unity Technologies.
